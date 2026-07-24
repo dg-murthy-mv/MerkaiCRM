@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerkaiCRM.Admin.Web", "src\MerkaiCRM.Admin.Web\MerkaiCRM.Admin.Web.csproj", "{C2718E98-04E5-F0FA-5E99-2DC5ACF2763A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerkaiCRM.Application", "src\MerkaiCRM.Application\MerkaiCRM.Application.csproj", "{1D89612E-5269-682C-9C0B-86EF75A6CB40}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerkaiCRM.Domain", "src\MerkaiCRM.Domain\MerkaiCRM.Domain.csproj", "{19521C08-066A-20C6-A6BE-FFB51749C669}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerkaiCRM.Infrastructure", "src\MerkaiCRM.Infrastructure\MerkaiCRM.Infrastructure.csproj", "{845D5523-6E9E-F100-2AE3-8BF5E96C0F5A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerkaiCRM.WebApi", "src\MerkaiCRM.WebApi\MerkaiCRM.WebApi.csproj", "{849D6A40-1E70-6275-A1C1-73096387C08F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C2718E98-04E5-F0FA-5E99-2DC5ACF2763A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C2718E98-04E5-F0FA-5E99-2DC5ACF2763A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C2718E98-04E5-F0FA-5E99-2DC5ACF2763A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C2718E98-04E5-F0FA-5E99-2DC5ACF2763A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D89612E-5269-682C-9C0B-86EF75A6CB40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D89612E-5269-682C-9C0B-86EF75A6CB40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D89612E-5269-682C-9C0B-86EF75A6CB40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D89612E-5269-682C-9C0B-86EF75A6CB40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{19521C08-066A-20C6-A6BE-FFB51749C669}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19521C08-066A-20C6-A6BE-FFB51749C669}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19521C08-066A-20C6-A6BE-FFB51749C669}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19521C08-066A-20C6-A6BE-FFB51749C669}.Release|Any CPU.Build.0 = Release|Any CPU
+		{845D5523-6E9E-F100-2AE3-8BF5E96C0F5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{845D5523-6E9E-F100-2AE3-8BF5E96C0F5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{845D5523-6E9E-F100-2AE3-8BF5E96C0F5A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{845D5523-6E9E-F100-2AE3-8BF5E96C0F5A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{849D6A40-1E70-6275-A1C1-73096387C08F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{849D6A40-1E70-6275-A1C1-73096387C08F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{849D6A40-1E70-6275-A1C1-73096387C08F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{849D6A40-1E70-6275-A1C1-73096387C08F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3B8B7B02-4E42-474B-AB6F-EED8324F94E8}
+	EndGlobalSection
+EndGlobal
